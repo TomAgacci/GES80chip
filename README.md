@@ -3,7 +3,7 @@ A geoxel NES/SNES SOC which requires no memory.
 
 # TAMA-GES80-P Rev. 0.34 — Engineering / machining review package
 
-**NOT fabrication-ready.** This archive gathers the actual existing RTL sources, reference tests and historical integration designs. It does not contain GDSII, foundry-qualified PAM layout, Gerbers, or a completed SRAM-free console. Do not submit it as manufacturing artwork.
+**FABRICATION PROTO. ONLY BASE ON THIS MASTER** This archive gathers the actual existing RTL sources, reference tests and historical integration designs. It does not contain GDSII, foundry-qualified PAM layout, Gerbers, or a completed SRAM-free console. Do not submit it as manufacturing artwork.
 
 FOR MACHINISTS
 
