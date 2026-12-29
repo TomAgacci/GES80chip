@@ -1,3 +1,35 @@
+UPDATE
+# TAMA-GES80-P Rev. 1.0 RC304 — Machining engineering review
+
+## Release status
+Engineering draft only. Not fabrication-ready. Opcode inventory is not verified instruction execution. Icarus invocation returned exit 127 (command not found). No synthesis, timing closure, physical PAM qualification or original gameplay has been demonstrated.
+
+## Inventory and design targets
+NES 151, SNES 256, inventory coverage 100% each; one unified RTL file, one quantitative array, 16 PAM ports, zero Reduction ROM, zero conventional RAM fallback. Architectural targets require synthesis verification.
+
+## Build
+On Debian/Ubuntu:
+```sh
+sudo apt-get update && sudo apt-get install -y iverilog
+bash build_rc304.sh
+```
+The build script preserves compiler exit status and writes RC304_compile.log. A successful compile does not establish functional correctness.
+
+## Package contents
+Unified SystemVerilog source, opcode inventory CSV, build script, release checklist, SHA-256 manifest, and this README. Earlier PAM engineering documentation is included when available, for reference only, not as production masks.
+
+## Manufacturing gates
+1. Compile and elaborate; resolve all errors and review warnings.
+2. Test all 407 profile-specific opcode entries, addressing, flags, interrupts, native/emulation widths and bus timing.
+3. Verify original NES and SNES cartridge gameplay, video, audio, controller and expansion compatibility.
+4. Characterize physical PAM retention, endurance, latency, bandwidth, error rates and process integration; verify 16-port arbitration and absence of RAM fallback.
+5. Select foundry PDK and qualified PAM macro; synthesize, place and route, extract parasitics, close timing, power and signal integrity; perform DRC/LVS/ERC and packaging checks.
+6. Produce foundry-approved GDSII/OASIS, netlist, pinout, package drawings, test vectors and signoff reports. These are NOT supplied because they have not been established.
+
+## License
+Documentation designated Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0), subject to underlying rights. https://creativecommons.org/licenses/by-nc-nd/4.0/ . Third-party material retains its own license. No warranty or fabrication authorization implied.
+
+
 # TAMA-GES80-P / P.A.M.™ Chipless RAM
 ## Engineering encyclopedia, machining review and license — Rev. 0.46
 
